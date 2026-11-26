@@ -6,17 +6,29 @@
 <title>Dubaiperfum258 · Perfumes árabes</title>
 <meta name="description" content="Catálogo Dubaiperfum258: perfumes árabes com alta fixação. Loja na Matola, entregas em todo o país.">
 <meta name="theme-color" content="#f2ede5">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dubaiperfum258 · Perfumes árabes">
+<meta property="og:description" content="Veja o catálogo e encomende pelo WhatsApp. Loja na Matola, entregas em todo o país.">
+<meta property="og:image" content="https://alcapone69-al.github.io/dubaiperfum258-catalogo/og.jpg">
+<meta property="og:url" content="https://alcapone69-al.github.io/dubaiperfum258-catalogo/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* VOICE: perfumaria editorial, calma, segura; menos ornamento, mais espaço
    IDEA: a montra da loja vista como revista de moda
    PICTURE: os próprios frascos, grandes, em papel marfim, mexendo com o scroll
    COLOUR and TYPE: marfim, tinta quase preta, âmbar profundo; Instrument Serif + Manrope
    LAYOUT: hero tipográfico, faixa de marcas, destaques em scroll horizontal, manifesto escuro, catálogo, visita */
+@font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/instrument-serif-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/instrument-serif-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/manrope-latin-wght-normal.woff2) format("woff2")}
 :root{color-scheme:light;--bg:#f2ede5;--tile:#e9e2d6;--ink:#16130f;--mute:#6d655a;--line:#d8cfc1;--amber:#94622a;--dark:#14110d;--cream:#f2ede5}
 *{box-sizing:border-box;min-width:0;margin:0}
 html{scroll-padding-top:80px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 body{background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
@@ -30,7 +42,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .nav.solid{background:rgba(242,237,229,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .nav.hide{transform:translateY(-100%)}
 .nav .wrap{display:flex;align-items:center;gap:20px;height:68px}
-.mark{display:flex;align-items:center;gap:10px;font:400 25px/1 "Instrument Serif",serif}
+.mark{display:flex;align-items:center;gap:10px;min-height:44px;font:400 25px/1 "Instrument Serif",serif}
 .mark img{width:30px;height:38px;object-fit:cover;border-radius:4px}
 .nav nav{margin-left:auto;display:flex;gap:26px;font-size:14px;font-weight:600}
 .nav nav a{position:relative;padding:12px 0}
@@ -76,7 +88,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .fcard{width:clamp(260px,30vw,420px);flex:none}
 .fcard .ph{display:grid;place-items:center;width:100%;aspect-ratio:4/5;background:var(--tile);border-radius:6px;overflow:hidden}
 .fcard .ph img{width:82%;height:82%;object-fit:contain;mix-blend-mode:multiply;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
-.fcard:hover .ph img{transform:scale(1.05)}
+@media(hover:hover){.fcard:hover .ph img{transform:scale(1.05)}}
 .fcard .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;margin-top:14px;align-items:baseline}
 .fcard h3{font:400 30px/1.05 "Instrument Serif",serif}
 .fcard .pr{font-weight:700;white-space:nowrap}
@@ -97,9 +109,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 /* catálogo */
 .cat{padding:clamp(80px,11vw,150px) 0}
 .tools{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between;margin-bottom:40px;padding-bottom:14px;border-bottom:1px solid var(--line)}
-.tabs{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;max-width:100%}
+.tabs{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;max-width:100%;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:30px}
 .tabs::-webkit-scrollbar{display:none}
-.tab{flex:none;min-height:44px;font-size:15px;font-weight:600;color:var(--mute);position:relative}
+.tab{flex:none;min-height:44px;min-width:44px;font-size:15px;font-weight:600;color:var(--mute);position:relative}
 .tab[aria-pressed=true]{color:var(--ink)}
 .tab[aria-pressed=true]::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;background:var(--amber)}
 .search{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--ink);flex:0 1 300px}
@@ -107,7 +119,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:48px 24px}
 .card .ph{position:relative;aspect-ratio:1/1;background:var(--tile);border-radius:6px;overflow:hidden;display:grid;place-items:center}
 .card .ph img{width:80%;height:80%;object-fit:contain;mix-blend-mode:multiply;transition:transform .8s cubic-bezier(.2,.7,.2,1),opacity .3s}
-.card:hover .ph img{transform:scale(1.05)}
+@media(hover:hover){.card:hover .ph img{transform:scale(1.05)}}
 .card .cnt{position:absolute;left:12px;top:10px;font-size:12px;font-weight:600;color:var(--mute)}
 .card .bd{padding-top:14px}
 .card .row{display:flex;justify-content:space-between;align-items:baseline;gap:4px 12px;flex-wrap:wrap}.card h3{flex:1 1 60%}
@@ -141,7 +153,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .visit .h2 em{color:#e3c48f}
 .visit h4{font-size:13px;color:#b7ad9e;font-weight:600;margin-bottom:8px}
 .visit p{font-size:17px;line-height:1.8}
-.visit a.t{border-bottom:1px solid #5a5045}
+.visit a.t{border-bottom:1px solid #5a5045;display:inline-block;padding:9px 0 2px;line-height:1.3}
 .visit .pillbtn{background:var(--cream);color:var(--ink);margin-top:22px}
 .visit .pillbtn:hover{background:#e3c48f}
 .giant{font:400 clamp(60px,15.5vw,250px)/.8 "Instrument Serif",serif;letter-spacing:-.03em;white-space:nowrap;margin-top:clamp(60px,8vw,110px);color:#2c251d;text-align:center;padding-bottom:.08em}
@@ -152,7 +164,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 /* encomenda */
 .sheet{position:fixed;inset:0;z-index:60;display:flex;align-items:flex-end;justify-content:center;background:rgba(20,17,13,.45);opacity:0;pointer-events:none;transition:opacity .3s}
 .sheet.on{opacity:1;pointer-events:auto}
-.box{width:min(520px,100%);background:var(--bg);border-radius:18px 18px 0 0;padding:24px 22px calc(24px + env(safe-area-inset-bottom));max-height:92vh;overflow:auto;transform:translateY(30px);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.box{width:min(520px,100%);background:var(--bg);border-radius:18px 18px 0 0;padding:24px 22px calc(24px + env(safe-area-inset-bottom));max-height:92vh;max-height:92dvh;overflow:auto;overscroll-behavior:contain;transform:translateY(30px);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .sheet.on .box{transform:none}
 @media(min-width:600px){.sheet{align-items:center}.box{border-radius:18px}}
 .box .hd{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;align-items:center}
@@ -165,6 +177,33 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .box .row>*{flex:1;justify-content:center}
 .wa{position:fixed;right:16px;bottom:16px;z-index:30;display:flex;align-items:center;gap:8px;min-height:50px;padding:0 18px 0 14px;border-radius:99px;background:var(--ink);color:var(--cream);font-weight:700;font-size:14px;box-shadow:0 10px 30px rgba(20,17,13,.25)}
 .wa svg{width:22px;height:22px;color:#4ade80}
+.wa{transition:opacity .3s,transform .3s}
+.wa.off{opacity:0;transform:translateY(20px);pointer-events:none}
+html.lock{overflow:hidden}
+
+/* telemóvel */
+@media(max-width:600px){
+ .hero{min-height:auto;padding-top:92px;padding-bottom:0}
+ .hero h1{font-size:15.5vw}
+ .hero .side p{font-size:16px;margin-bottom:18px}
+ .meta{margin-top:20px}
+ .shelf{flex:none;height:180px;min-height:0;margin-top:22px}
+ .shelf figure{flex-basis:31%}
+ .marq{padding:14px 0}
+ .head{margin-bottom:24px}
+ .head p{font-size:15px}
+ .ver{min-height:42px;padding:0 14px}
+ .vers{gap:8px}
+ .grid{gap:40px}
+ .card h3{font-size:26px}
+ .tools{gap:10px;margin-bottom:28px}
+ .search{flex:1 1 100%}
+ .mani .big{font-size:9vw}
+ .wa{width:54px;height:54px;padding:0;justify-content:center;font-size:0;gap:0;right:14px;bottom:14px}
+ .wa svg{width:26px;height:26px}
+ .box .row{flex-direction:column-reverse}
+ .giant{font-size:17vw}
+}
 
 /* estado inicial das animações (só com JS e motion ligado) */
 .js .rv{opacity:0;transform:translateY(40px)}
@@ -293,7 +332,7 @@ const $=id=>document.getElementById(id);
 const one=BR.map(b=>`<span>${b}</span>`).join('');$('mq').innerHTML=one+one;
 
 $('htrack').innerHTML=FEAT.map(([id,i])=>{const x=P.find(p=>p.id===id),v=x.v[i];return `<article class="fcard">
-  <button class="ph" type="button" data-o="${x.id}" data-v="${i}" aria-label="Encomendar ${esc(x.n)} ${esc(v.n)}"><img src="img/p/${v.i}.jpg" alt="${esc(x.n+' '+v.n)}" loading="lazy"></button>
+  <button class="ph" type="button" data-o="${x.id}" data-v="${i}" aria-label="Encomendar ${esc(x.n)} ${esc(v.n)}"><img src="img/p/${v.i}.jpg" alt="${esc(x.n+' '+v.n)}" loading="lazy" decoding="async"></button>
   <div class="row"><h3>${esc(x.v.length>1?v.n:x.n)}</h3><span class="pr">${mt(x.p)}</span></div>
   <div class="by">${esc(x.v.length>1?x.n+' · '+x.b:x.b)}</div></article>`}).join('')+`<div class="fcard end"><a href="#catalogo">Ver tudo →</a></div>`;
 
@@ -313,7 +352,7 @@ function opts(x){
 function render(){
   const L=P.filter(ok);
   $('grid').innerHTML=L.map(x=>{const v=x.v[cv[x.id]];return `<article class="card">
-    <div class="ph"><img id="im-${x.id}" src="img/p/${v.i}.jpg" alt="${esc(x.n+' '+v.n)}" loading="lazy">${x.v.length>1?`<span class="cnt">${x.v.length} ${x.sel?'aromas':'versões'}</span>`:''}</div>
+    <div class="ph"><img id="im-${x.id}" src="img/p/${v.i}.jpg" alt="${esc(x.n+' '+v.n)}" loading="lazy" decoding="async">${x.v.length>1?`<span class="cnt">${x.v.length} ${x.sel?'aromas':'versões'}</span>`:''}</div>
     <div class="bd"><div class="row"><h3>${esc(x.n)}</h3><span class="pr">${mt(x.p)}</span></div>
     <div class="by">${esc(x.b)}</div>
     ${x.ins?`<div class="ins">Inspiração: <i>${esc(x.ins)}</i></div>`:''}
@@ -335,7 +374,7 @@ $('grid').addEventListener('change',e=>{const s=e.target.closest('[data-s]');if(
 const sh=$('sheet'),sV=$('sV'),sProv=$('sProv'),sN=$('sN'),sGo=$('sGo');
 sProv.innerHTML=PROV.map(p=>`<option>${p}</option>`).join('');
 try{const s=localStorage.getItem('dp_prov');if(s)sProv.value=s}catch(e){}
-let cur=null;
+let cur=null,lastFocus=null,atFoot=false;const html=document.documentElement,wa=document.querySelector('.wa');
 function link(){
   if(!cur)return;
   const v=cur.v[+sV.value||0],vt=cur.v.length>1?' ('+v.n+')':'',nm=sN.value.trim();
@@ -348,9 +387,9 @@ function openSheet(id,vi){
   $('sT').textContent=cur.n;$('sB').textContent=cur.b;$('sP').textContent=mt(cur.p);
   $('vWrap').style.display=cur.v.length>1?'block':'none';
   sV.innerHTML=cur.v.map((v,i)=>`<option value="${i}"${i===cv[cur.id]?' selected':''}>${esc(v.n)}</option>`).join('');
-  link();sh.classList.add('on');if(window.__lenis)window.__lenis.stop();
+  link();sh.classList.add('on');html.classList.add('lock');wa.classList.add('off');if(window.__lenis)window.__lenis.stop();lastFocus=document.activeElement;setTimeout(()=>(cur.v.length>1?sV:sProv).focus({preventScroll:true}),60);
 }
-const closeSheet=()=>{sh.classList.remove('on');if(window.__lenis)window.__lenis.start()};
+const closeSheet=()=>{if(!sh.classList.contains('on'))return;sh.classList.remove('on');html.classList.remove('lock');wa.classList.toggle('off',atFoot);if(window.__lenis)window.__lenis.start();if(lastFocus)lastFocus.focus({preventScroll:true})};
 document.addEventListener('click',e=>{
   const vb=e.target.closest('.ver');if(vb){pick(vb.dataset.id,+vb.dataset.i);return}
   const o=e.target.closest('[data-o]');if(o)openSheet(o.dataset.o,o.dataset.v!=null?+o.dataset.v:null);
@@ -364,24 +403,27 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
 const big=$('big');big.innerHTML=big.textContent.split(' ').map(w=>`<span class="w">${esc(w)}</span>`).join(' ');
 
 let ly=0;const nav=$('nav');
-addEventListener('scroll',()=>{const y=scrollY;nav.classList.toggle('solid',y>40);nav.classList.toggle('hide',y>ly&&y>500);ly=y},{passive:true});
+addEventListener('scroll',()=>{const y=scrollY;nav.classList.toggle('solid',y>40);nav.classList.toggle('hide',y>ly+4&&y>600);ly=y},{passive:true});
+
+new IntersectionObserver(([e])=>{atFoot=e.isIntersecting;if(!sh.classList.contains('on'))wa.classList.toggle('off',atFoot)}).observe(document.querySelector('.visit .cols'));
 
 render();
 
-const html=document.documentElement;
 const showAll=()=>{html.classList.remove('js')};
 if(!html.classList.contains('js')){}
 else if(!window.gsap||!window.ScrollTrigger){showAll()}
 else{
   gsap.registerPlugin(ScrollTrigger);
-  if(window.Lenis){const l=new Lenis({lerp:.1});window.__lenis=l;l.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>l.raf(t*1000));gsap.ticker.lagSmoothing(0);
+  ScrollTrigger.config({ignoreMobileResize:true});
+  if(window.Lenis&&!matchMedia('(pointer:coarse)').matches){const l=new Lenis({lerp:.1});window.__lenis=l;l.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>l.raf(t*1000));gsap.ticker.lagSmoothing(0);
     document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();l.scrollTo(t,{offset:-70})}}))}
   gsap.to('.hero .line>span',{y:0,duration:1.2,ease:'expo.out',stagger:.1,delay:.1});
   gsap.to('.hero .rv',{opacity:1,y:0,duration:1,ease:'expo.out',stagger:.1,delay:.5});
   gsap.from('#shelf figure',{yPercent:30,opacity:0,duration:1.4,ease:'expo.out',stagger:.08,delay:.35});
   document.querySelectorAll('#shelf figure').forEach(fg=>gsap.to(fg,{y:+fg.dataset.s,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}}));
   gsap.to('.hero h1',{yPercent:-18,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
-  const rev=()=>ScrollTrigger.batch('.rv:not(.done):not(.hero .rv), .card:not(.done)',{start:'top 90%',onEnter:b=>{b.forEach(e=>e.classList.add('done'));gsap.fromTo(b,{opacity:0,y:40},{opacity:1,y:0,duration:1,ease:'expo.out',stagger:.07,overwrite:true})}});
+  const io=new IntersectionObserver(es=>{const vis=es.filter(e=>e.isIntersecting).map(e=>e.target);if(!vis.length)return;vis.forEach(e=>io.unobserve(e));gsap.fromTo(vis,{opacity:0,y:40},{opacity:1,y:0,duration:.9,ease:'expo.out',stagger:.06,overwrite:true})},{rootMargin:'0px 0px -8% 0px'});
+  const rev=()=>document.querySelectorAll('.rv:not(.done):not(.hero .rv),.card:not(.done)').forEach(e=>{e.classList.add('done');io.observe(e)});
   rev();window.__anim=()=>{rev();ScrollTrigger.refresh()};
   gsap.to('#big .w',{opacity:1,stagger:.05,ease:'none',scrollTrigger:{trigger:'#big',start:'top 80%',end:'bottom 45%',scrub:true}});
   ScrollTrigger.matchMedia({'(min-width:768px)':()=>{
@@ -390,7 +432,7 @@ else{
   }});
   gsap.fromTo('#giant',{xPercent:-8},{xPercent:4,ease:'none',scrollTrigger:{trigger:'.visit',start:'top bottom',end:'bottom bottom',scrub:true}});
   addEventListener('load',()=>ScrollTrigger.refresh());
-  setTimeout(()=>{if(getComputedStyle(document.querySelector('.hero .line>span')).transform.includes('matrix')&&gsap.getProperty('.hero .line>span','y')>10)showAll()},4000);
+  setTimeout(()=>{if(gsap.getProperty('.hero .line>span','y')>10)showAll()},4000);
 }
 }
 </script>
