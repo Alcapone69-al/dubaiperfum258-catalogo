@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dubaiperfum258 · Modelo Branco Minimal</title>
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: boutique internacional, discreta, exata
+   IDEA: a prateleira de uma loja de conceito: fotos grandes, texto pequeno, nada a mais
+   PICTURE: os frascos em fundo branco, grandes, lado a lado
+   COLOUR and TYPE: branco, preto, um cinzento quente e um verde WhatsApp só no botão; Inter Tight
+   LAYOUT: barra fina, faixa de texto, grelha 2 colunas no telemóvel, ficha do produto em painel */
+:root{--ink:#111;--mute:#7a7672;--line:#e8e5e1;--soft:#f6f4f1}
+*{box-sizing:border-box;margin:0;min-width:0}
+html{scroll-behavior:smooth}
+body{background:#fff;color:var(--ink);font:400 15px/1.55 "Inter Tight",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.wrap{max-width:1360px;margin:0 auto;padding:0 max(3.5vw,16px)}
+.up{font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.promo{background:var(--ink);color:#fff;text-align:center;padding:9px 12px}
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:58px}
+.nav .l{display:flex;gap:22px}.nav .r{display:flex;justify-content:flex-end;gap:18px;align-items:center}
+.brand{font-weight:600;font-size:19px;letter-spacing:-.01em}
+.hero{padding:clamp(48px,8vw,120px) 0 clamp(36px,5vw,64px)}
+.hero h1{font-weight:300;font-size:clamp(40px,7.5vw,108px);line-height:.98;letter-spacing:-.035em;max-width:12ch}
+.hero .sub{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:16px;margin-top:28px}
+.hero p{color:var(--mute);max-width:42ch}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:99px;background:var(--ink);color:#fff;font-weight:500}
+.pill.light{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.pill.wa{background:#1fa855}
+.bar{position:sticky;top:58px;z-index:15;background:#fff;border-block:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:8px;height:54px}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:36px;padding:0 14px;border-radius:99px;background:var(--soft);font-size:13px}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff}
+.srch{display:flex;align-items:center;gap:6px;border-left:1px solid var(--line);padding-left:12px}
+.srch input{border:0;outline:0;font:15px "Inter Tight",sans-serif;width:180px;min-height:40px;background:transparent}
+.count{color:var(--mute);padding:18px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--line);border:1px solid var(--line)}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.srch input{width:110px}.nav .l{display:none}.nav .wrap{grid-template-columns:1fr auto}}
+.card{background:#fff;padding:14px 14px 18px;display:flex;flex-direction:column;cursor:pointer;position:relative}
+.card .ph{aspect-ratio:1;display:grid;place-items:center;overflow:hidden}
+.card .ph img{width:92%;height:92%;object-fit:contain;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+@media(hover:hover){.card:hover .ph img{transform:scale(1.04)}}
+.card .tag{position:absolute;left:14px;top:14px;color:var(--mute)}
+.card h3{font-weight:500;font-size:15px;margin-top:10px}
+.card .b{color:var(--mute);font-size:13px}
+.card .pr{margin-top:6px;font-weight:500}
+.dots{display:flex;gap:5px;margin-top:8px}.dots i{width:7px;height:7px;border-radius:50%;background:var(--line)}
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);margin:clamp(50px,7vw,90px) 0}
+.info div{background:var(--soft);padding:28px}
+.info b{display:block;font-weight:500;font-size:18px;margin-bottom:6px}
+.info p{color:var(--mute)}
+@media(max-width:700px){.info{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding:40px 0 100px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px}
+footer p,footer a{color:var(--mute);display:block;line-height:1.9}
+@media(max-width:700px){footer .cols{grid-template-columns:1fr}}
+/* ficha do produto */
+.pd{position:fixed;inset:0;z-index:50;background:rgba(17,17,17,.35);display:flex;justify-content:flex-end;opacity:0;pointer-events:none;transition:.3s}
+.pd.on{opacity:1;pointer-events:auto}
+.panel{width:min(520px,100%);height:100%;background:#fff;overflow:auto;transform:translateX(30px);transition:.35s cubic-bezier(.2,.7,.2,1);display:flex;flex-direction:column}
+.pd.on .panel{transform:none}
+.panel .top{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line)}
+.panel .big{background:var(--soft);aspect-ratio:1;display:grid;place-items:center}
+.panel .big img{width:86%;height:86%;object-fit:contain;mix-blend-mode:multiply}
+.panel .body{padding:22px 20px calc(24px + env(safe-area-inset-bottom));display:grid;gap:14px}
+.panel h2{font-weight:400;font-size:30px;letter-spacing:-.02em;line-height:1.05}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{min-height:40px;padding:0 14px;border:1px solid var(--line);font-size:14px}
+.opt[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.panel select,.panel input{width:100%;min-height:46px;border:1px solid var(--line);font:16px "Inter Tight",sans-serif;padding:0 12px;background:#fff}
+.panel .lbl{color:var(--mute);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.panel .pill{justify-content:center;min-height:52px}
+html.lock{overflow:hidden}
+</style>
+</head>
+<body>
+<div class="promo up">Entregas em todo o país · Loja na Matola · Encomendas pelo WhatsApp</div>
+<header class="nav"><div class="wrap">
+  <div class="l up"><a href="#loja">Perfumes</a><a href="#sobre">Sobre</a></div>
+  <a class="brand" href="#">dubaiperfum258</a>
+  <div class="r"><a class="up" href="https://wa.me/258847837462" target="_blank" rel="noopener">Contacto</a></div>
+</div></header>
+
+<section class="wrap hero">
+  <div class="up" style="color:var(--mute)">Perfumes árabes · desde 2023</div>
+  <h1>Perfumes que ficam depois de passar.</h1>
+  <div class="sub"><p>Interpretações dos perfumes mais icónicos do mundo, das grandes casas do Médio Oriente. Alta fixação, preço justo.</p><a class="pill" href="#loja">Comprar agora</a></div>
+</section>
+
+<div class="bar" id="loja"><div class="wrap">
+  <div class="chips" id="chips"></div>
+  <label class="srch"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Procurar" aria-label="Procurar"></label>
+</div></div>
+<div class="wrap">
+  <div class="count up" id="count"></div>
+  <div class="grid" id="grid"></div>
+  <div class="info" id="sobre">
+    <div><b>Alta fixação</b><p>Alta concentração de essência, para durar o dia todo.</p></div>
+    <div><b>Inspirados em ícones</b><p>Feitos pelas grandes casas árabes, inspirados no luxo internacional.</p></div>
+    <div><b>Entrega ou levantamento</b><p>Enviamos para todas as províncias, ou levante na loja da Matola.</p></div>
+  </div>
+</div>
+<footer><div class="wrap cols">
+  <div><div class="brand" style="margin-bottom:8px">dubaiperfum258</div><p>Avenida Samora Machel, Matola D (N4)</p></div>
+  <div><div class="up" style="margin-bottom:8px">Contacto</div><a href="tel:+258875866813">87 586 6813</a><a href="https://wa.me/258847837462" target="_blank" rel="noopener">WhatsApp 84 783 7462</a></div>
+  <div><div class="up" style="margin-bottom:8px">Siga</div><a href="https://instagram.com/dubaiperfum258" target="_blank" rel="noopener">Instagram</a></div>
+</div></footer>
+
+<div class="pd" id="pd" role="dialog" aria-modal="true" aria-labelledby="pT"><div class="panel">
+  <div class="top"><span class="up" id="pB"></span><button class="up" id="pX" style="min-height:40px">Fechar ✕</button></div>
+  <div class="big"><img id="pI" alt=""></div>
+  <div class="body">
+    <h2 id="pT"></h2><div id="pIns" style="color:var(--mute)"></div><div style="font-size:20px;font-weight:500" id="pP"></div>
+    <div id="pOW"><div class="lbl" style="margin-bottom:8px">Versão</div><div class="opts" id="pO"></div></div>
+    <div><div class="lbl" style="margin-bottom:8px">Entrega</div><select id="pR" aria-label="Província de entrega"></select></div>
+    <input id="pN" placeholder="O seu nome (opcional)" aria-label="O seu nome" autocomplete="name">
+    <a class="pill wa" id="pGo" href="#" target="_blank" rel="noopener">Encomendar pelo WhatsApp</a>
+  </div>
+</div></div>
+
+<script src="../dados.js"></script>
+<script>
+{
+const { P, FILTROS, PROV, mt, esc, img, passa, wa } = DP;
+const $ = id => document.getElementById(id);
+let f = 'todos', q = '', cur = null, vi = 0;
+$('chips').innerHTML = FILTROS.map(([k, l]) => `<button class="chip" data-f="${k}" aria-pressed="${k === f}">${l}</button>`).join('');
+function render() {
+  const L = P.filter(x => passa(x, f, q));
+  $('count').textContent = L.length + (L.length === 1 ? ' perfume' : ' perfumes');
+  $('grid').innerHTML = L.map(x => `<article class="card" data-o="${x.id}" tabindex="0" role="button" aria-label="${esc(x.n)}">
+    ${x.c.includes('nicho') ? '<span class="tag up">Nicho</span>' : ''}
+    <div class="ph"><img src="${img(x.v[0].i)}" alt="${esc(x.n)}" loading="lazy"></div>
+    <h3>${esc(x.n)}</h3><div class="b">${esc(x.b)}</div><div class="pr">${mt(x.p)}</div>
+    ${x.v.length > 1 ? `<div class="dots" aria-label="${x.v.length} versões">${x.v.map(() => '<i></i>').join('')}</div>` : ''}</article>`).join('');
+}
+$('chips').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; f = b.dataset.f; $('chips').querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c === b)); render(); };
+$('q').oninput = e => { q = e.target.value.trim().toLowerCase(); render(); };
+$('pR').innerHTML = PROV.map(p => `<option>${p}</option>`).join('');
+const link = () => { $('pGo').href = wa(cur, vi, $('pR').value, $('pN').value.trim()); };
+function setV(i) { vi = i; $('pI').src = img(cur.v[i].i); $('pI').alt = cur.n + ' ' + cur.v[i].n; $('pO').querySelectorAll('.opt').forEach(o => o.setAttribute('aria-pressed', +o.dataset.i === i)); link(); }
+function open(id) {
+  cur = P.find(x => x.id === id); $('pT').textContent = cur.n; $('pB').textContent = cur.b; $('pP').textContent = mt(cur.p); $('pIns').textContent = cur.ins ? 'Inspiração: ' + cur.ins : '';
+  $('pOW').style.display = cur.v.length > 1 ? '' : 'none';
+  $('pO').innerHTML = cur.v.map((v, i) => `<button class="opt" data-i="${i}">${esc(v.n)}</button>`).join('');
+  setV(0); $('pd').classList.add('on'); document.documentElement.classList.add('lock'); $('pX').focus();
+}
+const close = () => { $('pd').classList.remove('on'); document.documentElement.classList.remove('lock'); };
+$('grid').onclick = e => { const c = e.target.closest('[data-o]'); if (c) open(c.dataset.o); };
+$('grid').onkeydown = e => { if (e.key === 'Enter') { const c = e.target.closest('[data-o]'); if (c) open(c.dataset.o); } };
+$('pO').onclick = e => { const o = e.target.closest('.opt'); if (o) setV(+o.dataset.i); };
+['pR', 'pN'].forEach(k => $(k).addEventListener('input', link));
+$('pX').onclick = close; $('pd').onclick = e => { if (e.target.id === 'pd') close(); };
+document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+render();
+}
+</script>
+</body>
+</html>
